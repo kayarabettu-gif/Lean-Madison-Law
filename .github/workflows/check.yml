@@ -1,0 +1,24 @@
+name: Verify
+on: [push, pull_request]
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  proofs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install pinned test dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run importer, resolver, and repository tests
+        run: python -m pytest -q tools
+      - name: Reproduce results and generated Lean from the committed data
+        run: python tools/build.py --check

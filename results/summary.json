@@ -1,0 +1,438 @@
+{
+  "inventory": {
+    "chapters": 42,
+    "headings": 1319,
+    "repealed": 91,
+    "reserved": 30,
+    "in_force": 1198,
+    "printed_ranges": 35,
+    "chapter_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      45
+    ],
+    "headings_by_chapter": {
+      "1": 13,
+      "2": 46,
+      "3": 51,
+      "4": 38,
+      "5": 20,
+      "6": 21,
+      "7": 51,
+      "8": 53,
+      "9": 45,
+      "10": 51,
+      "11": 13,
+      "12": 115,
+      "13": 24,
+      "14": 41,
+      "15": 7,
+      "16": 9,
+      "17": 14,
+      "18": 17,
+      "19": 15,
+      "20": 17,
+      "21": 33,
+      "22": 21,
+      "23": 79,
+      "24": 15,
+      "25": 36,
+      "26": 19,
+      "27": 17,
+      "28": 130,
+      "29": 37,
+      "30": 32,
+      "31": 31,
+      "32": 19,
+      "33": 42,
+      "34": 46,
+      "35": 6,
+      "36": 6,
+      "37": 13,
+      "38": 15,
+      "39": 8,
+      "40": 18,
+      "41": 28,
+      "45": 7
+    }
+  },
+  "references": {
+    "section_citations": 3397,
+    "section_resolved": 3341,
+    "section_stale": 45,
+    "section_dangling": 11,
+    "deposit_schedule_citations": 557,
+    "chapter_citations": 233,
+    "chapter_dangling": 0,
+    "relative_subsection_citations": 743,
+    "external_citations": 146,
+    "subsection_checks": {
+      "found": 2567,
+      "not_found": 27,
+      "unstructured": 5
+    },
+    "this_chapter_mentions": 439,
+    "exceptions": {
+      "dangling": 11,
+      "stale": 45,
+      "subsection_not_found": 27
+    },
+    "exceptions_by_verification": {
+      "dangling/confirmed": 8,
+      "dangling/data artifact": 3,
+      "stale/confirmed": 45,
+      "subsection_not_found/confirmed": 26,
+      "subsection_not_found/data artifact": 1
+    },
+    "confirmed_by_target": {
+      "dangling/18.30": 1,
+      "dangling/19.16": 3,
+      "dangling/28.03": 1,
+      "dangling/28.12": 1,
+      "dangling/28.21": 1,
+      "dangling/3.305": 1,
+      "stale/10.085": 9,
+      "stale/12.02": 1,
+      "stale/12.59-12.75": 5,
+      "stale/12.93-12.121": 8,
+      "stale/25.025": 1,
+      "stale/25.225": 2,
+      "stale/28.121": 4,
+      "stale/28.121-28.125": 7,
+      "stale/3.23-3.29": 1,
+      "stale/3.42": 1,
+      "stale/3.42-3.49": 1,
+      "stale/33.55": 1,
+      "stale/38.12": 1,
+      "stale/4.23": 2,
+      "stale/9.19": 1,
+      "subsection_not_found/10.18": 1,
+      "subsection_not_found/12.87": 3,
+      "subsection_not_found/25.23": 1,
+      "subsection_not_found/28.052": 1,
+      "subsection_not_found/28.182": 2,
+      "subsection_not_found/29.20": 2,
+      "subsection_not_found/3.14": 1,
+      "subsection_not_found/3.38": 1,
+      "subsection_not_found/30.01": 1,
+      "subsection_not_found/31.04": 1,
+      "subsection_not_found/32.06": 1,
+      "subsection_not_found/32.09": 1,
+      "subsection_not_found/33.02": 9,
+      "subsection_not_found/41.09": 1
+    },
+    "confirmed_still_printed_in_current_edition": 43,
+    "confirmed_corrected_since_snapshot": 11,
+    "source_sections_with_citations": 573,
+    "lean": {
+      "distinct_targets": 651,
+      "section_citations": 3397,
+      "dangling_citations": 11,
+      "dangling_targets": 9,
+      "stale_citations": 45,
+      "stale_targets": 29
+    }
+  },
+  "catalogue": {
+    "matters": 3337,
+    "by_type": {
+      "Charter Ordinance": 27,
+      "Ordinance": 3310
+    },
+    "by_status_top": {
+      "Passed": 3082,
+      "Filed": 177,
+      "Denied": 16,
+      "Withdrawn": 12,
+      "Defeated": 11,
+      "Held in Commission": 6
+    },
+    "with_enactment_number": 3085,
+    "earliest_intro": "2004-10-08",
+    "passed_in_snapshot": 3027,
+    "passed_after_snapshot": 54,
+    "title_targets": 4324,
+    "title_targets_present": 3683,
+    "title_targets_not_present": {
+      "absent/explained": 522,
+      "absent/unexplained": 21,
+      "repealed_or_reserved/explained": 98
+    },
+    "title_targets_unexplained": 21,
+    "title_old_zoning_map_only": 9,
+    "title_target_history_elsewhere": [
+      "ORD-13-00198 28.32 -> 1.08",
+      "ORD-14-00182 28.18 -> 1.08 23.18",
+      "ORD-18-00033 34.097 -> 34.01 34.02 34.03 34.105 34.304 34.307 34.308 34.321 34.403 34.503 34.507 34.607 34.620 34.907 34.1004 34.1023 34.1029 34.5608 34.5704",
+      "ORD-18-00033 34.1022 -> 34.01 34.02 34.03 34.105 34.304 34.307 34.308 34.321 34.403 34.503 34.507 34.607 34.620 34.907 34.1004 34.1023 34.1029 34.5608 34.5704",
+      "ORD-18-00033 34.1028 -> 34.01 34.02 34.03 34.105 34.304 34.307 34.308 34.321 34.403 34.503 34.507 34.607 34.620 34.907 34.1004 34.1023 34.1029 34.5608 34.5704",
+      "ORD-18-00033 34.320 -> 34.01 34.02 34.03 34.105 34.304 34.307 34.308 34.321 34.403 34.503 34.507 34.607 34.620 34.907 34.1004 34.1023 34.1029 34.5608 34.5704",
+      "ORD-18-00033 34.609 -> 34.01 34.02 34.03 34.105 34.304 34.307 34.308 34.321 34.403 34.503 34.507 34.607 34.620 34.907 34.1004 34.1023 34.1029 34.5608 34.5704",
+      "ORD-18-00103 34.605 -> 34.02 34.03 34.105 34.202 34.315 34.321 34.603 34.604 34.607 34.620 34.701 34.705 34.904 34.1004 34.1029 34.3100",
+      "ORD-18-00103 34.703 -> 34.02 34.03 34.105 34.202 34.315 34.321 34.603 34.604 34.607 34.620 34.701 34.705 34.904 34.1004 34.1029 34.3100",
+      "ORD-19-00047 28.901 -> 28.091 28.151",
+      "ORD-22-00045 2.029 -> 2.29"
+    ],
+    "history_ord_occurrences": 5560,
+    "history_ord_distinct": 1284,
+    "history_match": {
+      "absent_from_legistar": 3,
+      "day_before_enactment_date": 3614,
+      "effective_date_not_in_legistar": 173,
+      "enactment_date": 1331,
+      "mismatch": 342,
+      "no_date_in_note": 58,
+      "passed_date": 39
+    },
+    "legistar_ordinances_with_non_ORD_number": 1,
+    "legistar_duplicate_numbers": 0,
+    "history_date_mismatch_ordinances": 77,
+    "history_nonstandard_number_occurrences": 19,
+    "history_nonstandard_numbers": 8,
+    "history_pre2004_occurrences": 3730,
+    "chronology": {
+      "relations_fetched_for": 3337,
+      "matters_with_relations": 41,
+      "distinct_edges": 43,
+      "edges_to_ordinances": 0,
+      "edges_outside_ordinance_catalogue_by_type": {
+        "Communication": 1,
+        "Demolition Permit": 1,
+        "Discussion Item": 2,
+        "Miscellaneous": 17,
+        "Petition": 2,
+        "Presentation": 1,
+        "Resolution": 19
+      },
+      "classification": {
+        "same_date": 15,
+        "target_earlier": 14,
+        "target_later": 14
+      },
+      "reciprocal_pairs": 0
+    },
+    "history_chronology": {
+      "notes_with_dates": 6319,
+      "notes_with_two_or_more_dates": 1443,
+      "adjacent_pairs": 2907,
+      "adjacent_pairs_backwards": 25,
+      "amended_before_created": 21
+    },
+    "chapter_events": {
+      "18": [
+        [
+          "2021-03-27",
+          "ORD-21-00025",
+          "repealing and recreating"
+        ]
+      ],
+      "19": [
+        [
+          "2021-03-27",
+          "ORD-21-00026",
+          "repealing and recreating"
+        ]
+      ],
+      "21": [
+        [
+          "2019-11-14",
+          "ORD-19-00080",
+          "repealing"
+        ],
+        [
+          "2025-03-21",
+          "ORD-25-00012",
+          "creating"
+        ]
+      ],
+      "28": [
+        [
+          "2013-01-02",
+          "ORD-11-00061",
+          "repealing and recreating (chapter header)"
+        ]
+      ],
+      "29": [
+        [
+          "2021-03-27",
+          "ORD-21-00024",
+          "repealing and recreating"
+        ]
+      ],
+      "31": [
+        [
+          "2009-08-01",
+          "ORD-09-00091",
+          "repealing and recreating (chapter header)"
+        ],
+        [
+          "2013-05-30",
+          "ORD-13-00094",
+          "repealing and recreating"
+        ],
+        [
+          "2013-05-30",
+          "ORD-13-00094",
+          "repealing and recreating (chapter header)"
+        ]
+      ],
+      "34": [
+        [
+          "2010-09-15",
+          "ORD-10-00083",
+          "repealing and recreating"
+        ]
+      ],
+      "35": [
+        [
+          "2012-11-13",
+          "ORD-12-00142",
+          "repealing and recreating"
+        ]
+      ],
+      "36": [
+        [
+          "2008-09-18",
+          "ORD-08-00106",
+          "repealing and recreating"
+        ]
+      ],
+      "37": [
+        [
+          "2012-11-13",
+          "ORD-12-00141",
+          "repealing and recreating"
+        ],
+        [
+          "2020-06-11",
+          "ORD-20-00051",
+          "repealing and recreating"
+        ]
+      ],
+      "41": [
+        [
+          "2015-07-30",
+          "ORD-15-00072",
+          "creating"
+        ]
+      ]
+    },
+    "lean_shards": {
+      "valid": true,
+      "matters": 3337,
+      "links": 43,
+      "absent_targets": 42,
+      "absent_links": 43,
+      "self_links": 0,
+      "max_incoming": 2
+    },
+    "lean_enactments": {
+      "legistar_numbers": 3061,
+      "cited_numbers": 1284,
+      "cited_occurrences": 5560,
+      "absent_numbers": 1,
+      "absent_occurrences": 3
+    }
+  },
+  "drafting": {
+    "number_pairs": 6212,
+    "dollar_pairs": 1227,
+    "number_pair_mismatches": 3,
+    "penalty_ranges": 336,
+    "penalty_chains": 20,
+    "ranges_in_chains": 47,
+    "inverted_ranges": 0,
+    "decreasing_steps": 0
+  },
+  "subsections_lean": {
+    "distinct_checked": 1041,
+    "citations_checked": 2594,
+    "distinct_missing": 21,
+    "missing_citations": 27
+  },
+  "titles_lean": {
+    "distinct_targets": 719,
+    "title_citations": 4324,
+    "dangling_targets": 42,
+    "dangling_citations": 543,
+    "stale_targets": 48,
+    "stale_citations": 98
+  },
+  "register": {
+    "entries": 99,
+    "by_category": {
+      "conflicting thresholds": 2,
+      "reference to a number the code does not print": 8,
+      "reference to a repealed or reserved section": 41,
+      "reference to a subsection the section does not print": 26,
+      "number written two ways that disagree": 3,
+      "history note vs text": 1,
+      "code vs catalogue": 2,
+      "ordinance title names a section the code does not have": 14,
+      "guidance vs ordinance": 2
+    },
+    "by_verification": {
+      "confirmed": 90,
+      "plausible": 9
+    },
+    "confirmed_still_printed_or_current": 58,
+    "confirmed_corrected_since_snapshot": 11
+  },
+  "source": {
+    "code": {
+      "publisher": "Municode Library (CivicPlus) for the City of Madison",
+      "library_url": "https://library.municode.com/wi/madison/codes/code_of_ordinances",
+      "frozen_edition": "Revision 27 print/looseleaf publication, codified through ORD-26-00022, published May 15, 2026",
+      "frozen_edition_online_version": "https://library.municode.com/wi/madison/codes/code_of_ordinances/495762",
+      "frozen_edition_online_date": "2026-07-10",
+      "obtained_via": "Library 'Download publication PDF' button, one manual download (api.municode.com/PublicationPdfDownload/3198)",
+      "pdf_file_name_served": "Madison, WI Code of Ordinances.pdf",
+      "pdf_sha256": "dc0fc341d00416be7df57438506db3c9743cf96b07edfe43c9bfdcc4b2818643",
+      "pdf_bytes": 42853565,
+      "pdf_pages": 2822,
+      "pdf_created": "2026-09-14T17:01:54Z",
+      "retrieved": "2026-12-08",
+      "current_online_edition_at_retrieval": "Revision 28 - Supplement 3 (jobId 500136), banner: Codified through ORD-26-00040, published August 3, 2026 (Rev. 28, Update 3); online 2026-09-01",
+      "extractor": "pypdf 7.3.1 (tools/fetch_municode.py)"
+    }
+  }
+}

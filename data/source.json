@@ -1,0 +1,18 @@
+{
+  "code": {
+    "publisher": "Municode Library (CivicPlus) for the City of Madison",
+    "library_url": "https://library.municode.com/wi/madison/codes/code_of_ordinances",
+    "frozen_edition": "Revision 27 print/looseleaf publication, codified through ORD-26-00022, published May 15, 2026",
+    "frozen_edition_online_version": "https://library.municode.com/wi/madison/codes/code_of_ordinances/495762",
+    "frozen_edition_online_date": "2026-07-10",
+    "obtained_via": "Library 'Download publication PDF' button, one manual download (api.municode.com/PublicationPdfDownload/3198)",
+    "pdf_file_name_served": "Madison, WI Code of Ordinances.pdf",
+    "pdf_sha256": "dc0fc341d00416be7df57438506db3c9743cf96b07edfe43c9bfdcc4b2818643",
+    "pdf_bytes": 42853565,
+    "pdf_pages": 2822,
+    "pdf_created": "2026-09-14T17:01:54Z",
+    "retrieved": "2026-12-08",
+    "current_online_edition_at_retrieval": "Revision 28 - Supplement 3 (jobId 500136), banner: Codified through ORD-26-00040, published August 3, 2026 (Rev. 28, Update 3); online 2026-09-01",
+    "extractor": "pypdf 7.3.1 (tools/fetch_municode.py)"
+  }
+}

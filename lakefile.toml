@@ -1,0 +1,6 @@
+name = "lean-madison-law"
+version = "0.1.0"
+defaultTargets = ["MadisonLaw"]
+
+[[lean_lib]]
+name = "MadisonLaw"

@@ -1,0 +1,16 @@
+.lake/
+__pycache__/
+*.pyc
+*.olean
+.pytest_cache/
+.venv/
+.DS_Store
+# Raw source text. CivicPlus's terms of use (s. 7, s. 12) do not permit
+# redistributing Municode site content. tools/fetch_municode.py describes how to
+# rebuild this cache from the publication PDF; only derived data is committed.
+data/raw/
+dist/
+*.zip
+# Local working files
+report/
+notes/

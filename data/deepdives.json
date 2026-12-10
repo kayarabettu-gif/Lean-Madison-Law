@@ -1,0 +1,95 @@
+{
+ "quorum_stated": {
+  "section": "2.01",
+  "pdf_page": 125,
+  "value": 14
+ },
+ "quorum_fraction": {
+  "section": "2.01",
+  "pdf_page": 125,
+  "fraction": [
+   2,
+   3
+  ]
+ },
+ "majority_all": {
+  "section": "2.18",
+  "pdf_page": 134,
+  "fraction": "majority"
+ },
+ "vacancy_rule": {
+  "section": "2.18",
+  "pdf_page": 134,
+  "fraction": "an absence, abstention, vacancy or other failure to vote does not change the number of votes"
+ },
+ "appropriation": {
+  "section": "2.19",
+  "pdf_page": 135,
+  "fraction": [
+   3,
+   4
+  ]
+ },
+ "suspend_rules": {
+  "section": "2.34",
+  "pdf_page": 138,
+  "fraction": [
+   2,
+   3
+  ]
+ },
+ "speaking_time": {
+  "section": "2.12",
+  "pdf_page": 133,
+  "fraction": [
+   2,
+   3
+  ]
+ },
+ "removal_motion": {
+  "section": "2.37",
+  "pdf_page": 141,
+  "fraction": "all members"
+ },
+ "removal_vote": {
+  "section": "2.37",
+  "pdf_page": 141,
+  "fraction": [
+   3,
+   4
+  ]
+ },
+ "respondent_votes": {
+  "section": "2.37",
+  "pdf_page": 141,
+  "fraction": "the alder-respondent shall be permitted to vote"
+ },
+ "heat_minimum": {
+  "section": "27.04",
+  "pdf_page": 1513,
+  "value": 67
+ },
+ "heat_occupant_exception": {
+  "section": "27.04",
+  "pdf_page": 1513,
+  "fraction": "the occupant of a room or an apartment may maintain a lesser temperature"
+ },
+ "snow_deadline": {
+  "section": "10.28",
+  "pdf_page": 798,
+  "value": 12
+ },
+ "snow_any_source": {
+  "section": "10.28",
+  "pdf_page": 798,
+  "fraction": "regardless of the source of accumulation"
+ },
+ "snow_first_offense": {
+  "section": "10.28",
+  "pdf_page": 798,
+  "range_dollars": [
+   20,
+   50
+  ]
+ }
+}

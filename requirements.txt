@@ -1,0 +1,4 @@
+# Only needed to rebuild data/ from the raw Municode PDF and to run the tests.
+# Regenerating results/ and the Lean files from data/ uses the standard library only.
+pypdf==7.3.1
+pytest==9.2.0
